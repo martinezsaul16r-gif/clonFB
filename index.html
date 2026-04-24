@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Ejemplo Educativo</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f0f2f5;
+        }
+
+        .contenedor {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .izquierda {
+            max-width: 500px;
+        }
+
+        .izquierda h1 {
+            color: #1877f2;
+            font-size: 60px;
+            margin-bottom: 10px;
+        }
+
+        .izquierda p {
+            font-size: 22px;
+        }
+
+        .login-box {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 350px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        .login-box input {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        .btn-login {
+            background-color: #1877f2;
+            color: white;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        .btn-login:hover {
+            background-color: #166fe5;
+        }
+
+        .link {
+            display: block;
+            margin: 10px 0;
+            color: #1877f2;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .linea {
+            border-top: 1px solid #ccc;
+            margin: 15px 0;
+        }
+
+        .btn-crear {
+            background-color: #42b72a;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn-crear:hover {
+            background-color: #36a420;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="contenedor">
+    
+    <div class="izquierda">
+        <h1>MiRed</h1>
+        <p>Conecta y comparte con las personas importantes en tu vida.</p>
+    </div>
+
+    <div>
+        <div class="login-box">
+            <input type="text" placeholder="Correo electrónico o teléfono">
+            <input type="password" placeholder="Contraseña">
+            
+            <button class="btn-login">Iniciar sesión</button>
+
+            <a href="#" class="link">¿Olvidaste tu contraseña?</a>
+
+            <div class="linea"></div>
+
+            <button class="btn-crear">Crear cuenta nueva</button>
+        </div>
+
+        <div class="footer">
+            <p><strong>Crea una página</strong> para un negocio o marca.</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
